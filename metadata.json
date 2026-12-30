@@ -1,0 +1,6 @@
+{
+  "name": "Workshop Machine Failure Forecaster",
+  "description": "Predict Equipment Problems. Monitor Machine Health. Plan Maintenance Smarter. Full-stack predictive maintenance console built for the MetroPT-3 industrial air compressor dataset.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
