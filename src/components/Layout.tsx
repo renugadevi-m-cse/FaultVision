@@ -49,11 +49,20 @@ export function Layout({ activePage, onNavigate, datasetName, openAlerts, header
   const sidebarContent = (
     <div className="flex flex-col h-full bg-[#0B192C] text-slate-200 select-none">
       <div className="px-5 py-5 border-b border-white/10">
-        <div className="text-[15px] font-semibold text-white leading-snug tracking-tight">
-          Workshop Machine Failure Forecaster
-        </div>
-        <div className="mt-1 text-[11px] text-slate-400 leading-snug">
-          Predictive Maintenance Console
+        <div className="flex items-start gap-3">
+          <img
+            src="/favicon.svg"
+            alt="FaultVision logo"
+            className="h-9 w-9 shrink-0 rounded-lg border border-white/10"
+          />
+          <div className="min-w-0">
+            <div className="text-[17px] font-bold text-white leading-tight tracking-tight">
+              FaultVision
+            </div>
+            <div className="mt-1 text-[11px] text-slate-400 leading-snug">
+              Industrial Machine Health &amp; Predictive Maintenance
+            </div>
+          </div>
         </div>
       </div>
 
@@ -131,11 +140,20 @@ export function Layout({ activePage, onNavigate, datasetName, openAlerts, header
               <Menu className="h-5 w-5" />
             </button>
             <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5 min-w-0">
-              <h1 className="text-lg font-semibold text-slate-900 tracking-tight whitespace-nowrap truncate">
+              <span className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0B192C] tracking-tight whitespace-nowrap lg:hidden">
+                <img src="/favicon.svg" alt="FaultVision" className="h-5 w-5 rounded" />
+                FaultVision
+              </span>
+              <span className="lg:hidden text-slate-300" aria-hidden="true">/</span>
+              <span className="hidden lg:inline text-sm font-bold text-[#0B192C] tracking-tight whitespace-nowrap">
+                FaultVision
+              </span>
+              <span className="hidden lg:inline text-slate-300" aria-hidden="true">·</span>
+              <h1 className="text-base sm:text-lg font-semibold text-slate-900 tracking-tight whitespace-nowrap truncate">
                 {currentTitle}
               </h1>
-              <span className="hidden sm:inline text-slate-300" aria-hidden="true">/</span>
-              <span className="hidden sm:inline text-xs font-medium text-slate-500 whitespace-nowrap">
+              <span className="hidden md:inline text-slate-300" aria-hidden="true">/</span>
+              <span className="hidden md:inline text-xs font-medium text-slate-500 whitespace-nowrap">
                 Historical operational dataset – MetroPT-3
               </span>
             </div>

@@ -38,9 +38,9 @@ export function ReportsPage() {
     if (!report) return;
     const doc = new jsPDF();
     doc.setFontSize(16);
-    doc.text('Workshop Machine Failure Forecaster', 14, 18);
+    doc.text('FaultVision', 14, 18);
     doc.setFontSize(10);
-    doc.text('Predictive Maintenance Analytical Report · MetroPT-3', 14, 25);
+    doc.text('Industrial Machine Health & Predictive Maintenance · MetroPT-3', 14, 25);
     doc.text(`Generated: ${report.generatedAt.slice(0, 19).replace('T', ' ')} UTC`, 14, 31);
 
     let y = 40;
@@ -116,7 +116,7 @@ export function ReportsPage() {
     );
     doc.text(lines, 14, y + 6);
 
-    doc.save('workshop_machine_failure_forecaster_report.pdf');
+    doc.save('faultvision_predictive_maintenance_report.pdf');
   }
 
   if (loading || !report) {
@@ -156,9 +156,9 @@ export function ReportsPage() {
       {/* Report Sections */}
       <div className="bg-white border border-slate-200 rounded-lg p-6 md:p-8 space-y-6 text-sm text-slate-700">
         <div className="border-b border-slate-200 pb-4">
-          <h1 className="text-xl font-bold text-slate-900">Workshop Machine Failure Forecaster</h1>
+          <h1 className="text-xl font-bold text-slate-900">FaultVision</h1>
           <p className="text-xs text-slate-500 mt-1">
-            Predict Equipment Problems. Monitor Machine Health. Plan Maintenance Smarter. · Historical operational dataset – MetroPT-3
+            Industrial Machine Health &amp; Predictive Maintenance · Historical operational dataset – MetroPT-3
           </p>
         </div>
 

@@ -103,8 +103,13 @@ export function DashboardPage({ onNavigate, onDatasetChanged }: DashboardPagePro
       {/* Scope & Date Filter Bar */}
       <div className="flex flex-wrap items-end justify-between gap-4 bg-white border border-slate-200 rounded-lg px-5 py-4">
         <div className="space-y-0.5 text-xs text-slate-600">
-          <div className="text-sm font-semibold text-slate-900">
-            {ds.fileName}
+          <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+            <span className="text-sm font-bold text-[#0B192C] tracking-tight">FaultVision</span>
+            <span className="text-slate-300" aria-hidden="true">·</span>
+            <span className="text-sm font-semibold text-slate-900">{ds.fileName}</span>
+          </div>
+          <div className="text-[11px] text-slate-500">
+            Industrial Machine Health &amp; Predictive Maintenance
           </div>
           <div className="font-mono tabular-nums text-[11px] text-slate-500">
             {ds.startTimestamp ?? 'N/A'} to {ds.endTimestamp ?? 'N/A'} · Quality {ds.qualityScore}% · Single industrial air compressor
